@@ -75,7 +75,7 @@ z-index:2;
 h1{
 
 font-family:"Dancing Script";
-font-size:55px;
+font-size:clamp(36px,6vw,55px);
 color:#ff4f81;
 
 }
@@ -83,7 +83,7 @@ color:#ff4f81;
 #typewriter{
 
 margin-top:20px;
-font-size:22px;
+font-size:clamp(16px,4vw,22px);
 color:#444;
 min-height:60px;
 
@@ -190,8 +190,42 @@ transform:translateY(120vh) rotate(360deg);
 }
 
 }
+/* ================= Mobile Responsive ================= */
+
+@media (max-width:768px){
+
+.container{
+    width:92%;
+    max-width:360px;
+    padding:25px;
+    border-radius:25px;
+}
+
+h1{
+    font-size:42px;
+    line-height:1.2;
+}
+
+#typewriter{
+    font-size:18px;
+    line-height:1.5;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    font-size:18px;
+}
+
+.left-bouquet,
+.right-bouquet{
+    display:none;
+}
+
+}
 
 </style>
+
 </head>
 
 <body>
